@@ -47,4 +47,4 @@ Add the folder to an AI assistant that supports Agent Skills (the SKILL.md forma
 
 ## 相关项目 / Related
 
-- [overseas-rental-ops](https://github.com/zhuz7-YUAN)：海外学生找房流程 skill。找到室友之后，可以一起用它找房。 A skill for the student flat-hunting workflow — once you've found a roommate, use it to find a place together.
+- [overseas-rental-ops](https://github.com/zhuz7-YUAN/overseas-rental-ops)：海外学生找房流程 skill。找到室友之后，可以一起用它找房。 A skill for the student flat-hunting workflow — once you've found a roommate, use it to find a place together.
